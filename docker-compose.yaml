@@ -1,13 +1,13 @@
 volumes:
-  app-node-modules:
+  gomoku-react-app-node-modules:
 
 services:
-  app:
+  gomoku-react-app:
     build:
       context: .
       dockerfile: Dockerfile.dev
     volumes:
       - ./app:/app
-      - app-node-modules:/app/node_modules
+      - gomoku-react-app-node-modules:/app/node_modules
     ports:
       - "5173:5173"
